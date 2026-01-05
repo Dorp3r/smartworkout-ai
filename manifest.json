@@ -1,0 +1,17 @@
+
+{
+  "short_name": "Dorp3r",
+  "name": "Projeto Dorp3r",
+  "icons": [
+    {
+      "src": "icon.png",
+      "type": "image/png",
+      "sizes": "192x192 512x512"
+    }
+  ],
+  "start_url": ".",
+  "display": "standalone",
+  "theme_color": "#0b1118",
+  "background_color": "#0b1118",
+  "orientation": "portrait"
+}
